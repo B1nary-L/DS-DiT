@@ -10,9 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://doi.org/10.1007/978-3-032-37029-7_16">📄 Paper</a>　
-  <a href="https://drive.google.com/drive/folders/1UG8jui9aAAeRkcwcxj5CEwT1ijNq9qgJ?usp=drive_link">📦 SECOND 8×</a>　
-  <a href="#quick-start">⚡ Quick start</a>
+  <a href="https://doi.org/10.1007/978-3-032-37029-7_16">📄&nbsp;Paper</a>&ensp;
+  <a href="https://arxiv.org/abs/2605.17980">↗&nbsp;arXiv</a>&ensp;
+  <a href="https://drive.google.com/drive/folders/1UG8jui9aAAeRkcwcxj5CEwT1ijNq9qgJ?usp=drive_link">📦&nbsp;SECOND&nbsp;8×</a>&ensp;
+  <a href="#quick-start">⚡&nbsp;Quick&nbsp;start</a>
 </p>
 
 <p align="center">Official PyTorch implementation for <strong>8×, 10×, and 16×</strong> remote sensing super-resolution.</p>
