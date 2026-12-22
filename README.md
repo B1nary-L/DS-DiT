@@ -59,7 +59,9 @@ Use a BF16-capable CUDA GPU with PyTorch ≥ 2.0 and a compatible torchvision bu
 ```bash
 git clone https://github.com/B1nary-L/DS-DiT.git
 cd DS-DiT
-python -m pip install -r requirements..txt
+conda create -n dsdit python=3.10 -y
+conda activate dsdit
+python -m pip install -r requirements.txt
 ```
 
 ### Downloads
